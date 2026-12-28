@@ -1,0 +1,360 @@
+
+/* =========================================
+   NOVEX — MISSION SECTION
+========================================= */
+
+.mission-section {
+    position: relative;
+    padding: 110px 5% 100px;
+    overflow: hidden;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mission-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* MAIN LAYOUT */
+
+.mission-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: clamp(50px, 7vw, 90px);
+}
+
+/* LEFT CONTENT */
+
+.mission-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 560px;
+    min-width: 0;
+}
+
+.mission-content .section-eyebrow {
+    margin-bottom: 24px;
+}
+
+.mission-title {
+    max-width: 540px;
+    font-size: clamp(42px, 4.3vw, 60px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    font-weight: 700;
+}
+
+.mission-title span {
+    color: var(--color-primary);
+}
+
+.mission-description {
+    max-width: 455px;
+    margin-top: 24px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.mission-description + .mission-description {
+    margin-top: 16px;
+}
+
+.mission-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 700;
+    transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.mission-cta:hover {
+    gap: 21px;
+    color: var(--color-primary-hover);
+}
+
+/* RIGHT VISUAL CARD */
+
+.mission-visual {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+    padding: 38px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(183, 245, 106, 0.11),
+            transparent 38%
+        ),
+        linear-gradient(
+            145deg,
+            #171e19 0%,
+            #0c100e 75%
+        );
+}
+
+.mission-glow {
+    position: absolute;
+    z-index: -1;
+    top: 15%;
+    right: -15%;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(183, 245, 106, 0.1);
+    filter: blur(90px);
+    pointer-events: none;
+}
+
+.mission-visual-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 440px;
+}
+
+.mission-visual-label {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mission-statement {
+    position: relative;
+    margin-top: 52px;
+}
+
+.mission-quote-mark {
+    display: block;
+    color: var(--color-primary);
+    font-family: Georgia, serif;
+    font-size: 68px;
+    line-height: 0.7;
+}
+
+.mission-statement h3 {
+    max-width: 410px;
+    margin-top: 20px;
+    color: var(--color-text);
+    font-size: clamp(30px, 3vw, 40px);
+    line-height: 1.17;
+    letter-spacing: -1.7px;
+    font-weight: 700;
+}
+
+.mission-visual-line {
+    display: block;
+    width: 55px;
+    height: 2px;
+    margin-top: 32px;
+    background: var(--color-primary);
+}
+
+.mission-visual-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.mission-visual-footer span:last-child {
+    max-width: 190px;
+    text-align: right;
+    line-height: 1.5;
+}
+
+/* DECORATIVE ORBITS */
+
+.mission-orbit {
+    position: absolute;
+    z-index: 0;
+    border: 1px solid rgba(183, 245, 106, 0.07);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.mission-orbit-one {
+    width: 360px;
+    height: 360px;
+    top: -210px;
+    right: -130px;
+}
+
+.mission-orbit-two {
+    width: 290px;
+    height: 290px;
+    bottom: -200px;
+    left: -120px;
+}
+
+/* PRINCIPLES */
+
+.mission-principles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    margin-top: 75px;
+    padding-top: 30px;
+    border-top: 1px solid var(--color-border);
+}
+
+.principle-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    min-width: 0;
+}
+
+.principle-number {
+    flex-shrink: 0;
+    padding-top: 2px;
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.principle-item h3 {
+    margin-bottom: 9px;
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.principle-item p {
+    max-width: 240px;
+    color: var(--color-text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .mission-section {
+        padding: 90px 5%;
+    }
+
+    .mission-layout {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 35px;
+    }
+
+    .mission-title {
+        font-size: clamp(38px, 5vw, 50px);
+    }
+
+    .mission-visual {
+        min-height: 390px;
+        padding: 28px;
+    }
+
+    .mission-statement h3 {
+        font-size: 32px;
+    }
+
+    .mission-principles {
+        gap: 22px;
+        margin-top: 65px;
+    }
+
+    .principle-item {
+        gap: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .mission-section {
+        padding: 75px 5%;
+    }
+
+    .mission-layout {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .mission-content {
+        max-width: 100%;
+    }
+
+    .mission-title {
+        max-width: 520px;
+        font-size: clamp(39px, 9vw, 50px);
+        letter-spacing: -2px;
+    }
+
+    .mission-description {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .mission-visual {
+        min-height: 370px;
+        padding: 28px;
+        border-radius: 18px;
+    }
+
+    .mission-statement {
+        margin-top: 48px;
+    }
+
+    .mission-statement h3 {
+        font-size: 34px;
+    }
+
+    .mission-principles {
+        grid-template-columns: 1fr;
+        gap: 27px;
+        margin-top: 55px;
+        padding-top: 28px;
+    }
+
+    .principle-item p {
+        max-width: 350px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .mission-title {
+        font-size: 36px;
+    }
+
+    .mission-visual {
+        min-height: 340px;
+        padding: 23px;
+    }
+
+    .mission-statement h3 {
+        font-size: 29px;
+    }
+
+    .mission-visual-footer {
+        flex-wrap: wrap;
+    }
+}

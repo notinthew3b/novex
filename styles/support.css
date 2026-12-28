@@ -1,0 +1,246 @@
+
+/* =========================================
+   NOVEX — SUPPORT SECTION
+========================================= */
+
+.support-section {
+    position: relative;
+    padding: 120px 5% 40px;
+    background: var(--color-background);
+    overflow: hidden;
+}
+
+.support-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 90px;
+}
+
+
+/* Support Content */
+
+.support-content {
+    max-width: 480px;
+}
+
+.support-title {
+    margin-top: 22px;
+    margin-bottom: 22px;
+    font-size: clamp(38px, 4.5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+}
+
+.support-title span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.support-description {
+    max-width: 440px;
+    margin-bottom: 32px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.support-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 21px;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: var(--color-background);
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.support-cta:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-3px);
+}
+
+.support-cta span {
+    font-size: 18px;
+}
+
+
+/* Support Cards */
+
+.support-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.support-card {
+    position: relative;
+    min-height: 225px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.support-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(183, 245, 106, 0.3);
+    background: var(--color-surface-light);
+}
+
+.support-card-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.support-card-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: rgba(183, 245, 106, 0.09);
+    color: var(--color-primary);
+    font-size: 20px;
+}
+
+.support-card-number {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.support-card h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.support-card p {
+    margin-bottom: 22px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.support-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.support-card a:hover {
+    gap: 15px;
+}
+
+
+/* Featured Support Card */
+
+.support-card-featured {
+    grid-column: 1 / -1;
+    min-height: 190px;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(183, 245, 106, 0.09),
+            transparent 45%
+        ),
+        var(--color-surface);
+}
+
+.support-card-featured .support-card-top {
+    margin-bottom: 20px;
+}
+
+
+/* Bottom Label */
+
+.support-bottom-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 85px;
+    padding-top: 22px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* Responsive Support */
+
+@media (max-width: 992px) {
+
+    .support-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .support-content {
+        max-width: 650px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .support-section {
+        padding: 90px 5% 35px;
+    }
+
+    .support-title {
+        font-size: clamp(36px, 8vw, 48px);
+    }
+
+    .support-cards {
+        gap: 12px;
+    }
+
+    .support-card {
+        padding: 20px;
+        min-height: 220px;
+    }
+
+    .support-bottom-line {
+        margin-top: 55px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .support-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .support-card,
+    .support-card-featured {
+        grid-column: auto;
+        min-height: 195px;
+    }
+
+    .support-bottom-line {
+        gap: 15px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}

@@ -1,0 +1,86 @@
+
+/* =================================
+   NOVEX — GLOBAL STYLES
+================================= */
+
+:root {
+    /* Brand Colors */
+    --color-background: #090B0B;
+    --color-surface: #141817;
+    --color-surface-light: #1C2220;
+
+    --color-primary: #B7F56A;
+    --color-primary-hover: #A3E653;
+
+    --color-text: #F4F6F3;
+    --color-text-muted: #929A94;
+
+    --color-success: #B7F56A;
+    --color-danger: #F06464;
+
+    --color-border: rgba(255, 255, 255, 0.08);
+
+    /* Typography */
+    --font-primary: 'Satoshi', sans-serif;
+
+    /* Layout */
+    --container-width: 1280px;
+    --container-padding: 5%;
+
+    /* Effects */
+    --transition: all 0.3s ease;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+img,
+svg {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+::selection {
+    background: var(--color-primary);
+    color: var(--color-background);
+}

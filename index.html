@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- DOCUMENT CONFIGURATION -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090B0B">
+
+    <title>NOVEX — Digital Assets. A Smarter Perspective.</title>
+
+    <meta name="description" content="Discover a smarter perspective on digital assets with NOVEX.">
+
+    <meta name="author" content="NOVEX">
+
+    <!-- FONT CDN -->
+
+    <!-- Satoshi Font - Fontshare -->
+    <link rel="preconnect" href="https://api.fontshare.com">
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/landing.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+
+    <!-- FAVICON -->
+
+    <link rel="icon" type="image/svg+xml" href="logo/novex-logo.svg">
+
+    <!-- CDN CONNECTIONS -->
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+    <!-- GSAP - Animation Library -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js">
+    </script>
+
+    <!-- GSAP - ScrollTrigger -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js">
+    </script>
+
+    <!-- TradingView - Lightweight Charts -->
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/lightweight-charts@5.0.8/dist/lightweight-charts.standalone.production.js">
+        </script>
+
+</head>
+
+
+<body>
+
+    <!-- NOVEX LANDING PAGE -->
+    <main id="app">
+
+        <!-- Navigation -->
+        <header class="navbar" id="navbar">
+            <div class="container navbar-container">
+
+                <!-- Brand -->
+                <a href="#hero" class="navbar-brand" aria-label="NOVEX Home">
+                    <img src="logo/novex-logo.png" class="brand-symbol" alt="NOVEX">
+                    <span class="brand-name">NOVEX</span>
+                </a>
+
+                <!-- Navigation Links -->
+                <nav class="nav-menu" data-nav-menu id="nav-menu">
+                    <a href="#hero" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#markets" class="nav-link">Markets</a>
+                    <a href="#mission" class="nav-link">Our Mission</a>
+                    <a href="#support" class="nav-link">Support</a>
+
+                    <!-- Mobile-only account links -->
+                    <div class="mobile-nav-actions">
+                        <a href="auth/login.html" class="mobile-login">Log In</a>
+                        <a href="auth/signup.html" class="btn-primary mobile-signup">
+                            Create Account
+                        </a>
+                    </div>
+                </nav>
+
+                <!-- Desktop Actions -->
+                <div class="navbar-actions">
+                    <a href="auth/login.html" class="nav-login">Log In</a>
+
+                    <a href="auth/signup.html" class="btn-primary nav-signup">
+                        Get Started
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button type="button" class="menu-toggle" data-menu-toggle aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero-section" id="hero">
+
+            <div class="container hero-container">
+
+                <!-- Hero Content -->
+                <div class="hero-content">
+
+                    <span class="hero-eyebrow" data-hero-item>
+                        <span class="eyebrow-dot"></span>
+                        A NEW PERSPECTIVE ON DIGITAL ASSETS
+                    </span>
+
+                    <h1 data-hero-item>
+                        Navigate the
+                        <span>Digital Asset</span>
+                        Economy.
+                    </h1>
+
+                    <p class="hero-description" data-hero-item>
+                        Explore digital assets with greater clarity.
+                        Discover market opportunities and take a more
+                        informed approach to your crypto journey.
+                    </p>
+
+                    <!-- Hero Actions -->
+                    <div class="hero-actions" data-hero-item>
+
+                        <a href="auth/signup.html" class="btn-primary hero-primary-btn">
+                            Get Started
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="#markets" class="btn-secondary hero-secondary-btn">
+                            Explore Markets
+                            <span aria-hidden="true">→</span>
+                        </a>
+
+                    </div>
+
+                    <!-- Trust Message -->
+                    <div class="hero-trust" data-hero-item>
+                        <span class="trust-icon">✦</span>
+                        <p>Clarity. Confidence. A smarter perspective.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Visual -->
+
+                <div class="hero-visual">
+
+                    <!-- Background Glow -->
+                    <div class="visual-glow"></div>
+
+                    <!-- Digital Globe -->
+                    <div class="digital-globe">
+                        <div class="globe-grid"></div>
+                        <div class="globe-glow"></div>
+                    </div>
+
+                    <!-- Orbital Rings -->
+                    <div class="hero-orbit orbit-one">
+                        <span class="orbit-point point-one"></span>
+                    </div>
+
+                    <div class="hero-orbit orbit-two">
+                        <span class="orbit-point point-two"></span>
+                    </div>
+
+                    <!-- Floating Bitcoin -->
+                    <div class="crypto-coin coin-bitcoin" data-float="12">
+                        <div class="coin-icon bitcoin-icon">
+                            <img src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="Bitcoin logo">
+                        </div>
+                        <div class="coin-info">
+                            <strong>Bitcoin</strong>
+                            <span>BTC</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Ethereum -->
+                    <div class="crypto-coin coin-ethereum" data-float="16">
+                        <div class="coin-icon ethereum-icon">
+                            <img src="https://cdn.simpleicons.org/ethereum/627EEA" alt="Ethereum logo">
+                        </div>
+                        <div class="coin-info">
+                            <strong>Ethereum</strong>
+                            <span>ETH</span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Solana -->
+                    <div class="crypto-coin coin-solana" data-float="10">
+                        <div class="coin-icon solana-icon">
+                            <img src="https://cdn.simpleicons.org/solana/9945FF" alt="Solana logo">
+                        </div>
+                        <div class="coin-info">
+                            <strong>Solana</strong>
+                            <span>SOL</span>
+                        </div>
+                    </div>
+
+                    <!-- Central NOVEX Market Card -->
+                    <div class="market-glass-card">
+
+                        <div class="market-card-header">
+                            <div class="market-card-brand">
+    <img
+        src="logo/novex-logo.png"
+        class="mini-brand-icon"
+        alt="NOVEX"
+    >
+    <span>NOVEX</span>
+</div>
+
+                            <span class="market-status">
+                                <span></span>
+                                MARKET OVERVIEW
+                            </span>
+                        </div>
+
+                        <div class="market-card-content">
+
+                            <div class="market-card-heading">
+                                <span>Digital asset markets</span>
+                                <h3>Explore the market.</h3>
+                                <p>Clarity starts with perspective.</p>
+                            </div>
+
+                            <!-- Decorative Chart -->
+                            <div class="market-chart">
+                                <svg viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#B7F56A" stop-opacity=".3" />
+                                            <stop offset="100%" stop-color="#B7F56A" stop-opacity="0" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <path
+                                        d="M0 95 C35 90 45 70 80 78 S125 65 155 72 S205 38 240 52 S290 32 320 42 S365 10 400 8 V120 H0 Z"
+                                        fill="url(#chartFill)" />
+
+                                    <path
+                                        d="M0 95 C35 90 45 70 80 78 S125 65 155 72 S205 38 240 52 S290 32 320 42 S365 10 400 8"
+                                        stroke="#B7F56A" stroke-width="3" stroke-linecap="round" />
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Asset List -->
+                        <div class="market-assets">
+
+                            <div class="market-asset">
+                                <div class="market-asset-identity">
+                                    <img src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="">
+                                    <div>
+                                        <strong>Bitcoin</strong>
+                                        <span>BTC</span>
+                                    </div>
+                                </div>
+                                <span class="asset-explore">Explore ↗</span>
+                            </div>
+
+                            <div class="market-asset">
+                                <div class="market-asset-identity">
+                                    <img src="https://cdn.simpleicons.org/ethereum/627EEA" alt="">
+                                    <div>
+                                        <strong>Ethereum</strong>
+                                        <span>ETH</span>
+                                    </div>
+                                </div>
+                                <span class="asset-explore">Explore ↗</span>
+                            </div>
+
+                            <div class="market-asset">
+                                <div class="market-asset-identity">
+                                    <img src="https://cdn.simpleicons.org/solana/9945FF" alt="">
+                                    <div>
+                                        <strong>Solana</strong>
+                                        <span>SOL</span>
+                                    </div>
+                                </div>
+                                <span class="asset-explore">Explore ↗</span>
+                            </div>
+
+                        </div>
+
+                        <div class="market-card-footer">
+                            <span>YOUR DIGITAL ASSET PERSPECTIVE</span>
+                            <span class="footer-pulse"></span>
+                        </div>
+
+                    </div>
+
+                    <!-- Bottom Light -->
+                    <div class="visual-base-light"></div>
+
+                </div>
+
+
+            </div>
+
+            <!-- Bottom Decorative Line -->
+            <div class="hero-bottom-line"></div>
+
+        </section>
+
+        <!-- Market Ticker -->
+        <section class="market-ticker-section" id="market-ticker">
+
+            <div class="ticker-heading">
+                <span class="ticker-indicator"></span>
+                <span>MARKET WATCH</span>
+            </div>
+
+            <div class="ticker-viewport">
+
+                <div class="ticker-track">
+
+                    <div class="ticker-item">
+                        <img src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="Bitcoin">
+                        <div class="ticker-asset">
+                            <strong>Bitcoin</strong>
+                            <span>BTC</span>
+                        </div>
+                        <span class="ticker-price" data-coin="bitcoin">Loading...</span>
+                        <span class="ticker-change" data-change="bitcoin">--</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <img src="https://cdn.simpleicons.org/ethereum/627EEA" alt="Ethereum">
+                        <div class="ticker-asset">
+                            <strong>Ethereum</strong>
+                            <span>ETH</span>
+                        </div>
+                        <span class="ticker-price" data-coin="ethereum">Loading...</span>
+                        <span class="ticker-change" data-change="ethereum">--</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <img src="https://cdn.simpleicons.org/solana/9945FF" alt="Solana">
+                        <div class="ticker-asset">
+                            <strong>Solana</strong>
+                            <span>SOL</span>
+                        </div>
+                        <span class="ticker-price" data-coin="solana">Loading...</span>
+                        <span class="ticker-change" data-change="solana">--</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <img src="https://cdn.simpleicons.org/bnbchain/F0B90B" alt="BNB">
+                        <div class="ticker-asset">
+                            <strong>BNB</strong>
+                            <span>BNB</span>
+                        </div>
+                        <span class="ticker-price" data-coin="binancecoin">Loading...</span>
+                        <span class="ticker-change" data-change="binancecoin">--</span>
+                    </div>
+
+                    <div class="ticker-item">
+                        <img src="https://cdn.simpleicons.org/xrp/FFFFFF" alt="XRP">
+                        <div class="ticker-asset">
+                            <strong>XRP</strong>
+                            <span>XRP</span>
+                        </div>
+                        <span class="ticker-price" data-coin="ripple">Loading...</span>
+                        <span class="ticker-change" data-change="ripple">--</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about-section" id="about">
+            <div class="container">
+
+                <div class="about-layout">
+
+                    <!-- LEFT CONTENT -->
+                    <div class="about-content">
+                        <span class="section-eyebrow">
+                            ABOUT NOVEX
+                        </span>
+
+                        <h2 class="about-title">
+                            A clearer way to
+                            <span>navigate digital assets.</span>
+                        </h2>
+
+                        <p class="about-description">
+                            The digital asset landscape is constantly evolving.
+                            NOVEX brings market insights, portfolio visibility
+                            and a streamlined experience together in one place.
+                        </p>
+
+                        <p class="about-description">
+                            Our goal is to make interacting with digital assets
+                            feel more intuitive, transparent and accessible.
+                            Less complexity. More clarity.
+                        </p>
+
+                        <a href="auth/signup.html" class="btn-primary about-cta">
+                            Get started
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                    <!-- RIGHT CONTENT -->
+                    <div class="about-visual">
+
+                        <div class="about-card about-card-main">
+                            <div class="about-card-top">
+                                <span class="about-card-label">
+                                    THE NOVEX APPROACH
+                                </span>
+
+                                <span class="about-card-icon">✳</span>
+                            </div>
+
+                            <img src="logo/novex-logo.png" class="about-card-symbol" alt="NOVEX icon">
+
+                            <h3>
+                                Built around
+                                <span>clarity.</span>
+                            </h3>
+
+                            <p>
+                                A more considered experience for the
+                                modern digital asset landscape.
+                            </p>
+
+                            <div class="about-card-line"></div>
+
+                            <div class="about-card-footer">
+                                <span>SIMPLIFY</span>
+                                <span>UNDERSTAND</span>
+                                <span>EVOLVE</span>
+                            </div>
+                        </div>
+
+                        <div class="about-floating-note">
+                            <span class="floating-note-icon">↗</span>
+                            <div>
+                                <strong>One perspective.</strong>
+                                <span>A broader digital asset view.</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Markets -->
+        <section class="markets-section" id="markets">
+            <div class="container">
+
+                <!-- SECTION HEADING -->
+                <div class="markets-heading">
+
+                    <div class="markets-heading-content">
+                        <span class="section-eyebrow">
+                            EXPLORE THE MARKET
+                        </span>
+
+                        <h2 class="section-title">
+                            Discover the world of
+                            <span>digital assets.</span>
+                        </h2>
+
+                        <p class="markets-description">
+                            Explore popular cryptocurrencies, follow market
+                            movements and stay informed with real-time
+                            digital asset insights.
+                        </p>
+                    </div>
+
+                    <a href="auth/signup.html" class="btn-secondary markets-link">
+                        Explore NOVEX
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+                <!-- MARKET OVERVIEW -->
+                <div class="markets-overview">
+
+                    <div class="markets-overview-label">
+                        <span class="markets-live-dot"></span>
+                        <span>POPULAR ASSETS</span>
+                    </div>
+
+                    <span class="markets-overview-note">
+                        Live market overview
+                    </span>
+
+                </div>
+
+                <!-- ASSET CARDS -->
+                <div class="markets-grid">
+
+                    <!-- BITCOIN -->
+                    <article class="asset-card" data-market-row="bitcoin">
+
+                        <div class="asset-card-top">
+                            <div class="asset-identity">
+                                <div class="asset-icon bitcoin-icon">
+                                    <img src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="Bitcoin">
+                                </div>
+
+                                <div class="asset-name">
+                                    <h3>Bitcoin</h3>
+                                    <span>BTC</span>
+                                </div>
+                            </div>
+
+                            <span class="asset-card-arrow">↗</span>
+                        </div>
+
+                        <div class="asset-card-price">
+                            <span class="asset-price-label">Current price</span>
+                            <strong data-market-price="bitcoin">Loading...</strong>
+                        </div>
+
+                        <div class="asset-card-divider"></div>
+
+                        <div class="asset-card-bottom">
+                            <div class="asset-change-group">
+                                <span class="asset-detail-label">24H CHANGE</span>
+                                <span class="market-row-change" data-market-change="bitcoin">--</span>
+                            </div>
+
+                            <div class="asset-cap-group">
+                                <span class="asset-detail-label">MARKET CAP</span>
+                                <strong data-market-cap="bitcoin">--</strong>
+                            </div>
+                        </div>
+
+                        <a href="auth/signup.html" class="asset-card-action">
+                            Explore asset <span>↗</span>
+                        </a>
+
+                    </article>
+
+                    <!-- ETHEREUM -->
+                    <article class="asset-card" data-market-row="ethereum">
+
+                        <div class="asset-card-top">
+                            <div class="asset-identity">
+                                <div class="asset-icon ethereum-icon">
+                                    <img src="https://cdn.simpleicons.org/ethereum/627EEA" alt="Ethereum">
+                                </div>
+
+                                <div class="asset-name">
+                                    <h3>Ethereum</h3>
+                                    <span>ETH</span>
+                                </div>
+                            </div>
+
+                            <span class="asset-card-arrow">↗</span>
+                        </div>
+
+                        <div class="asset-card-price">
+                            <span class="asset-price-label">Current price</span>
+                            <strong data-market-price="ethereum">Loading...</strong>
+                        </div>
+
+                        <div class="asset-card-divider"></div>
+
+                        <div class="asset-card-bottom">
+                            <div class="asset-change-group">
+                                <span class="asset-detail-label">24H CHANGE</span>
+                                <span class="market-row-change" data-market-change="ethereum">--</span>
+                            </div>
+
+                            <div class="asset-cap-group">
+                                <span class="asset-detail-label">MARKET CAP</span>
+                                <strong data-market-cap="ethereum">--</strong>
+                            </div>
+                        </div>
+
+                        <a href="auth/signup.html" class="asset-card-action">
+                            Explore asset <span>↗</span>
+                        </a>
+
+                    </article>
+
+                    <!-- SOLANA -->
+                    <article class="asset-card" data-market-row="solana">
+
+                        <div class="asset-card-top">
+                            <div class="asset-identity">
+                                <div class="asset-icon solana-icon">
+                                    <img src="https://cdn.simpleicons.org/solana/9945FF" alt="Solana">
+                                </div>
+
+                                <div class="asset-name">
+                                    <h3>Solana</h3>
+                                    <span>SOL</span>
+                                </div>
+                            </div>
+
+                            <span class="asset-card-arrow">↗</span>
+                        </div>
+
+                        <div class="asset-card-price">
+                            <span class="asset-price-label">Current price</span>
+                            <strong data-market-price="solana">Loading...</strong>
+                        </div>
+
+                        <div class="asset-card-divider"></div>
+
+                        <div class="asset-card-bottom">
+                            <div class="asset-change-group">
+                                <span class="asset-detail-label">24H CHANGE</span>
+                                <span class="market-row-change" data-market-change="solana">--</span>
+                            </div>
+
+                            <div class="asset-cap-group">
+                                <span class="asset-detail-label">MARKET CAP</span>
+                                <strong data-market-cap="solana">--</strong>
+                            </div>
+                        </div>
+
+                        <a href="auth/signup.html" class="asset-card-action">
+                            Explore asset <span>↗</span>
+                        </a>
+
+                    </article>
+
+                    <!-- BNB -->
+                    <article class="asset-card" data-market-row="binancecoin">
+
+                        <div class="asset-card-top">
+                            <div class="asset-identity">
+                                <div class="asset-icon bnb-icon">
+                                    <img src="https://cdn.simpleicons.org/bnbchain/F0B90B" alt="BNB">
+                                </div>
+
+                                <div class="asset-name">
+                                    <h3>BNB</h3>
+                                    <span>BNB</span>
+                                </div>
+                            </div>
+
+                            <span class="asset-card-arrow">↗</span>
+                        </div>
+
+                        <div class="asset-card-price">
+                            <span class="asset-price-label">Current price</span>
+                            <strong data-market-price="binancecoin">Loading...</strong>
+                        </div>
+
+                        <div class="asset-card-divider"></div>
+
+                        <div class="asset-card-bottom">
+                            <div class="asset-change-group">
+                                <span class="asset-detail-label">24H CHANGE</span>
+                                <span class="market-row-change" data-market-change="binancecoin">--</span>
+                            </div>
+
+                            <div class="asset-cap-group">
+                                <span class="asset-detail-label">MARKET CAP</span>
+                                <strong data-market-cap="binancecoin">--</strong>
+                            </div>
+                        </div>
+
+                        <a href="auth/signup.html" class="asset-card-action">
+                            Explore asset <span>↗</span>
+                        </a>
+
+                    </article>
+
+                    <!-- XRP -->
+                    <article class="asset-card" data-market-row="ripple">
+
+                        <div class="asset-card-top">
+                            <div class="asset-identity">
+                                <div class="asset-icon xrp-icon">
+                                    <img src="https://cdn.simpleicons.org/xrp/FFFFFF" alt="XRP">
+                                </div>
+
+                                <div class="asset-name">
+                                    <h3>XRP</h3>
+                                    <span>XRP</span>
+                                </div>
+                            </div>
+
+                            <span class="asset-card-arrow">↗</span>
+                        </div>
+
+                        <div class="asset-card-price">
+                            <span class="asset-price-label">Current price</span>
+                            <strong data-market-price="ripple">Loading...</strong>
+                        </div>
+
+                        <div class="asset-card-divider"></div>
+
+                        <div class="asset-card-bottom">
+                            <div class="asset-change-group">
+                                <span class="asset-detail-label">24H CHANGE</span>
+                                <span class="market-row-change" data-market-change="ripple">--</span>
+                            </div>
+
+                            <div class="asset-cap-group">
+                                <span class="asset-detail-label">MARKET CAP</span>
+                                <strong data-market-cap="ripple">--</strong>
+                            </div>
+                        </div>
+
+                        <a href="auth/signup.html" class="asset-card-action">
+                            Explore asset <span>↗</span>
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <!-- DISCLAIMER -->
+                <div class="markets-footer">
+                    <span>Market data powered by CoinGecko.</span>
+                    <span>Prices are indicative and may be delayed.</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section class="mission-section" id="mission">
+            <div class="container">
+
+                <div class="mission-layout">
+
+                    <!-- LEFT CONTENT -->
+                    <div class="mission-content">
+
+                        <span class="section-eyebrow">
+                            OUR MISSION
+                        </span>
+
+                        <h2 class="mission-title">
+                            The future of finance
+                            deserves a
+                            <span>clearer perspective.</span>
+                        </h2>
+
+                        <p class="mission-description">
+                            Digital assets are reshaping the financial landscape.
+                            But navigating this evolving space shouldn't feel
+                            unnecessarily complicated.
+                        </p>
+
+                        <p class="mission-description">
+                            NOVEX is built around a simple idea: give people
+                            a more intuitive way to explore digital assets,
+                            understand the market and make informed decisions.
+                        </p>
+
+                        <a href="auth/signup.html" class="mission-cta">
+                            Discover NOVEX
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                    </div>
+
+                    <!-- RIGHT VISUAL -->
+                    <div class="mission-visual">
+
+                        <div class="mission-glow"></div>
+
+                        <div class="mission-visual-content">
+
+                            <span class="mission-visual-label">
+                                THE NOVEX PRINCIPLE
+                            </span>
+
+                            <div class="mission-statement">
+                                <span class="mission-quote-mark">“</span>
+
+                                <h3>
+                                    Clarity isn't a feature.
+                                    It's the foundation.
+                                </h3>
+
+                                <span class="mission-visual-line"></span>
+
+                                <div class="mission-visual-footer">
+                                    <span>NOVEX</span>
+                                    <span>DIGITAL ASSETS. A SMARTER PERSPECTIVE.</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="mission-orbit mission-orbit-one"></div>
+                        <div class="mission-orbit mission-orbit-two"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRINCIPLES -->
+                <div class="mission-principles">
+
+                    <div class="principle-item">
+                        <span class="principle-number">01</span>
+                        <div>
+                            <h3>Clarity</h3>
+                            <p>Make complex market information easier to understand.</p>
+                        </div>
+                    </div>
+
+                    <div class="principle-item">
+                        <span class="principle-number">02</span>
+                        <div>
+                            <h3>Transparency</h3>
+                            <p>Present information with honesty and openness.</p>
+                        </div>
+                    </div>
+
+                    <div class="principle-item">
+                        <span class="principle-number">03</span>
+                        <div>
+                            <h3>Accessibility</h3>
+                            <p>Create a more intuitive digital asset experience.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Support -->
+        <section class="support-section" id="support">
+            <div class="container">
+
+                <div class="support-layout">
+
+                    <!-- Support Content -->
+
+                    <div class="support-content">
+
+                        <span class="section-eyebrow">
+                            HERE TO HELP
+                        </span>
+
+                        <h2 class="support-title">
+                            Your journey deserves
+                            <span>the right support.</span>
+                        </h2>
+
+                        <p class="support-description">
+                            Whether you're exploring digital assets for the
+                            first time or looking for more clarity, NOVEX is
+                            designed to make your experience easier.
+                        </p>
+
+                        <a href="auth/signup.html" class="support-cta">
+                            Get started with NOVEX
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+
+                    <!-- Support Cards -->
+
+                    <div class="support-cards">
+
+                        <article class="support-card">
+
+                            <div class="support-card-top">
+                                <span class="support-card-icon">↗</span>
+                                <span class="support-card-number">01</span>
+                            </div>
+
+                            <h3>Getting started</h3>
+
+                            <p>
+                                Discover the NOVEX experience and explore
+                                the tools available to you.
+                            </p>
+
+                            <a href="auth/signup.html">
+                                Create an account
+                                <span>→</span>
+                            </a>
+
+                        </article>
+
+
+                        <article class="support-card">
+
+                            <div class="support-card-top">
+                                <span class="support-card-icon">◇</span>
+                                <span class="support-card-number">02</span>
+                            </div>
+
+                            <h3>Explore the markets</h3>
+
+                            <p>
+                                Stay informed with market insights and
+                                real-time digital asset information.
+                            </p>
+
+                            <a href="#markets">
+                                View markets
+                                <span>→</span>
+                            </a>
+
+                        </article>
+
+
+                        <article class="support-card support-card-featured">
+
+                            <div class="support-card-top">
+                                <span class="support-card-icon">✳</span>
+                                <span class="support-card-number">03</span>
+                            </div>
+
+                            <h3>Need assistance?</h3>
+
+                            <p>
+                                We're building a more straightforward
+                                experience around your digital asset journey.
+                            </p>
+
+                            <a href="#footer">
+                                Get in touch
+                                <span>→</span>
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="support-bottom-line">
+                    <span>NOVEX SUPPORT</span>
+                    <span>CLARITY AT EVERY STEP.</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+
+        <div class="container">
+
+            <!-- Footer CTA -->
+
+            <div class="footer-cta">
+
+                <div class="footer-cta-content">
+                    <span class="footer-eyebrow">
+                        THE NEXT PERSPECTIVE
+                    </span>
+
+                    <h2>
+                        See digital assets
+                        <span>differently.</span>
+                    </h2>
+                </div>
+
+                <a href="auth/signup.html" class="footer-cta-button">
+                    Get started
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <!-- Footer Main -->
+
+            <div class="footer-main">
+
+                <!-- Brand Column -->
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">
+                        NOVEX<span>.</span>
+                    </a>
+
+                    <p>
+                        A smarter perspective on the evolving
+                        world of digital assets.
+                    </p>
+
+                    <div class="footer-brand-meta">
+                        <span class="footer-brand-dot"></span>
+                        <span>BUILT FOR A CHANGING FINANCIAL WORLD</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Navigation -->
+
+                <div class="footer-column">
+
+                    <span class="footer-column-label">01 / PLATFORM</span>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About NOVEX</a></li>
+                        <li><a href="#markets">Markets</a></li>
+                        <li><a href="#mission">Our mission</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Account -->
+
+                <div class="footer-column">
+
+                    <span class="footer-column-label">02 / ACCOUNT</span>
+
+                    <ul>
+                        <li><a href="auth/signup.html">Create account</a></li>
+                        <li><a href="auth/login.html">Sign in</a></li>
+                        <li><a href="dashboard/index.html">Dashboard</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Explore -->
+
+                <div class="footer-column">
+
+                    <span class="footer-column-label">03 / DISCOVER</span>
+
+                    <ul>
+                        <li><a href="#support">Support</a></li>
+                        <li><a href="#markets">Market overview</a></li>
+                        <li><a href="#about">Our approach</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer Disclaimer -->
+
+            <div class="footer-disclaimer">
+                <span class="footer-disclaimer-label">
+                    IMPORTANT INFORMATION
+                </span>
+
+                <p>
+                    Cryptocurrency markets are volatile and involve risk.
+                    Market information is provided for general
+                    informational purposes and should not be considered
+                    financial advice.
+                </p>
+            </div>
+
+
+            <!-- Large Wordmark -->
+
+            <div class="footer-watermark" aria-hidden="true">
+                NOVEX<span>.</span>
+            </div>
+
+
+            <!-- Bottom Bar -->
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="current-year">2026</span> NOVEX. ALL RIGHTS RESERVED.
+                </span>
+
+                <div class="footer-legal-links">
+                    <a href="#">PRIVACY POLICY</a>
+                    <a href="#">TERMS OF SERVICE</a>
+                </div>
+
+                <span class="footer-bottom-tagline">
+                    DIGITAL ASSETS. A SMARTER PERSPECTIVE.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <!-- NOVEX Scripts -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/interactions.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/landing.js"></script>
+    <script src="scripts/market.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,318 @@
+
+/* =================================
+   NOVEX — ABOUT SECTION
+================================= */
+
+.about-section {
+    position: relative;
+    padding: 120px 5%;
+    overflow: hidden;
+}
+
+.about-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* Main layout */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(50px, 7vw, 100px);
+}
+
+/* =================================
+   LEFT — ABOUT CONTENT
+================================= */
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 580px;
+    min-width: 0;
+}
+
+.about-content .section-eyebrow {
+    margin-bottom: 22px;
+}
+
+.about-title {
+    width: 100%;
+    max-width: 580px;
+    margin: 0;
+    font-size: clamp(42px, 4.5vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    font-weight: 700;
+}
+
+.about-title span {
+    display: inline;
+    color: var(--color-primary);
+}
+
+.about-description {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 22px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.about-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: fit-content;
+    min-height: 52px;
+    margin-top: 30px;
+    padding: 14px 24px;
+}
+
+/* =================================
+   RIGHT — ABOUT VISUAL
+================================= */
+
+.about-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+}
+
+.about-card-main {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    min-height: 360px;
+    padding: 32px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 80% 15%,
+            rgba(183, 245, 106, 0.12),
+            transparent 40%
+        ),
+        var(--color-surface);
+}
+
+.about-card-top,
+.about-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about-card-label {
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-card-icon {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.about-card-symbol {
+    margin-top: 35px;
+    color: var(--color-primary);
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: -5px;
+}
+
+.about-card-main h3 {
+    margin-top: 12px;
+    font-size: 29px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-card-main h3 span {
+    color: var(--color-primary);
+}
+
+.about-card-main p {
+    max-width: 290px;
+    margin-top: 12px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-card-line {
+    width: 100%;
+    height: 1px;
+    margin: 28px 0 20px;
+    background: var(--color-border);
+}
+
+.about-card-footer {
+    gap: 12px;
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Floating information card */
+
+.about-floating-note {
+    position: absolute;
+    right: -10px;
+    bottom: 25px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-surface-light);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.floating-note-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    background: rgba(183, 245, 106, 0.1);
+    color: var(--color-primary);
+}
+
+.about-floating-note div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.about-floating-note strong {
+    color: var(--color-text);
+    font-size: 12px;
+}
+
+.about-floating-note div span {
+    color: var(--color-text-muted);
+    font-size: 10px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 992px) {
+    .about-section {
+        padding: 100px 5%;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .about-content {
+        max-width: 720px;
+    }
+
+    .about-title {
+        max-width: 680px;
+    }
+
+    .about-description {
+        max-width: 600px;
+    }
+
+    .about-visual {
+        min-height: 430px;
+    }
+
+    .about-floating-note {
+        right: max(0px, calc((100% - 440px) / 2 - 15px));
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 576px) {
+    .about-section {
+        padding: 80px 5%;
+    }
+
+    .about-layout {
+        gap: 40px;
+    }
+
+    .about-content .section-eyebrow {
+        margin-bottom: 18px;
+    }
+
+    .about-title {
+        font-size: clamp(38px, 10vw, 48px);
+        line-height: 1.1;
+        letter-spacing: -1.8px;
+    }
+
+    .about-description {
+        margin-top: 18px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .about-cta {
+        margin-top: 25px;
+    }
+
+    .about-visual {
+        min-height: 370px;
+    }
+
+    .about-card-main {
+        min-height: 340px;
+        padding: 25px;
+    }
+
+    .about-card-symbol {
+        margin-top: 28px;
+    }
+
+    .about-card-main h3 {
+        font-size: 25px;
+    }
+
+    .about-floating-note {
+        right: 0;
+        bottom: 0;
+        padding: 12px;
+    }
+
+    .about-card-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}

@@ -1,0 +1,461 @@
+
+/* =========================================
+   NOVEX — PREMIUM MARKETS SECTION
+========================================= */
+
+.markets-section {
+    position: relative;
+    padding: 120px 5%;
+    overflow: hidden;
+    background: var(--color-background);
+}
+
+.markets-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.markets-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 65px;
+}
+
+.markets-heading-content {
+    max-width: 680px;
+}
+
+.markets-heading-content .section-title {
+    margin-top: 20px;
+    font-size: clamp(38px, 4.5vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+}
+
+.markets-heading-content .section-title span {
+    color: var(--color-primary);
+}
+
+.markets-description {
+    max-width: 500px;
+    margin-top: 20px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.markets-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+    min-height: 50px;
+    padding: 13px 22px;
+}
+
+/* =========================================
+   MARKET OVERVIEW HEADER
+========================================= */
+
+.markets-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.markets-overview-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.markets-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 12px rgba(183, 245, 106, 0.55);
+}
+
+.markets-overview-note {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+/* =========================================
+   ASSET GRID
+========================================= */
+
+.markets-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* =========================================
+   ASSET CARD
+========================================= */
+
+.asset-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 265px;
+    padding: 25px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    background: var(--color-surface);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.asset-card::before {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(183, 245, 106, 0.07),
+        transparent 70%
+    );
+    content: "";
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.asset-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(183, 245, 106, 0.28);
+    background: var(--color-surface-light);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+.asset-card:hover::before {
+    opacity: 1;
+}
+
+/* =========================================
+   ASSET IDENTITY
+========================================= */
+
+.asset-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.asset-identity {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.asset-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--color-border);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.asset-icon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.bitcoin-icon {
+    background: rgba(247, 147, 26, 0.08);
+}
+
+.ethereum-icon {
+    background: rgba(98, 126, 234, 0.09);
+}
+
+.solana-icon {
+    background: rgba(153, 69, 255, 0.09);
+}
+
+.bnb-icon {
+    background: rgba(240, 185, 11, 0.08);
+}
+
+.xrp-icon {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.asset-name {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.asset-name h3 {
+    overflow: hidden;
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.asset-name span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.asset-card-arrow {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 31px;
+    height: 31px;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.asset-card:hover .asset-card-arrow {
+    color: var(--color-primary);
+    border-color: rgba(183, 245, 106, 0.35);
+    background: rgba(183, 245, 106, 0.08);
+}
+
+/* =========================================
+   ASSET PRICE
+========================================= */
+
+.asset-card-price {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 32px;
+}
+
+.asset-price-label {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.asset-card-price strong {
+    overflow-wrap: anywhere;
+    color: var(--color-text);
+    font-size: clamp(22px, 2vw, 27px);
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+/* =========================================
+   CARD DIVIDER
+========================================= */
+
+.asset-card-divider {
+    width: 100%;
+    height: 1px;
+    margin: 23px 0 18px;
+    background: var(--color-border);
+}
+
+/* =========================================
+   MARKET DETAILS
+========================================= */
+
+.asset-card-bottom {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.asset-change-group,
+.asset-cap-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+}
+
+.asset-detail-label {
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.market-row-change {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: rgba(183, 245, 106, 0.09);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.market-row-change.negative {
+    background: rgba(240, 100, 100, 0.09);
+    color: var(--color-danger);
+}
+
+.asset-cap-group strong {
+    max-width: 100%;
+    overflow: hidden;
+    color: var(--color-text);
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* =========================================
+   CARD ACTION
+========================================= */
+
+.asset-card-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 20px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.asset-card-action span {
+    color: var(--color-primary);
+    font-size: 14px;
+}
+
+.asset-card-action:hover {
+    color: var(--color-primary);
+}
+
+/* =========================================
+   MARKETS FOOTER
+========================================= */
+
+.markets-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .markets-section {
+        padding: 100px 5%;
+    }
+
+    .markets-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .markets-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+    .markets-section {
+        padding: 85px 5%;
+    }
+
+    .markets-heading {
+        margin-bottom: 45px;
+    }
+
+    .markets-heading-content .section-title {
+        font-size: 38px;
+        letter-spacing: -1.7px;
+    }
+
+    .markets-description {
+        font-size: 14px;
+    }
+
+    .markets-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .markets-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .asset-card {
+        min-height: 250px;
+        padding: 22px;
+    }
+
+    .asset-card-price {
+        margin-top: 25px;
+    }
+
+    .asset-card-price strong {
+        font-size: 25px;
+    }
+
+    .markets-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        font-size: 10px;
+    }
+}

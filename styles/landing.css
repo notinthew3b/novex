@@ -1,0 +1,3774 @@
+
+/* =====================================================
+   NOVEX — LANDING PAGE STYLES
+   Premium Digital Asset Platform
+===================================================== */
+
+
+/* =====================================================
+   01. GLOBAL LANDING PAGE SETTINGS
+===================================================== */
+
+#app {
+    width: 100%;
+    overflow: hidden;
+}
+
+section {
+    position: relative;
+}
+
+.navbar .container,
+.hero-section .container,
+.about-section .container,
+.markets-section .container,
+.mission-section .container,
+.support-section .container,
+.footer .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+}
+
+
+/* =====================================================
+   02. NAVIGATION
+===================================================== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 22px 0;
+    background: rgba(9, 11, 11, 0.75);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.navbar.scrolled {
+    padding: 15px 0;
+    border-bottom-color: var(--color-border);
+    background: rgba(9, 11, 11, 0.94);
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.nav-logo img,
+.footer-logo img {
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a,
+.footer-links a,
+.footer-account-links a {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.footer-links a:hover,
+.footer-account-links a:hover {
+    color: var(--color-primary);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.btn-login {
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-login:hover {
+    color: var(--color-primary);
+}
+
+.nav-actions .btn-primary {
+    padding: 11px 20px;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--color-text);
+}
+
+
+/* =====================================================
+   03. HERO SECTION
+===================================================== */
+
+.hero-section {
+    min-height: 780px;
+    min-height: min(850px, 100svh);
+    display: flex;
+    align-items: center;
+    padding: 160px 0 110px;
+    isolation: isolate;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    top: 5%;
+    right: -10%;
+    background: radial-gradient(
+        circle,
+        rgba(183, 245, 106, 0.09),
+        transparent 70%
+    );
+    filter: blur(30px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-section .container {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+}
+
+.hero-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: var(--color-primary);
+}
+
+.hero-content h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -3.5px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: var(--color-primary);
+}
+
+.hero-content p {
+    max-width: 510px;
+    color: var(--color-text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-actions .btn-primary,
+.hero-actions .btn-secondary {
+    min-height: 50px;
+}
+
+.hero-visual {
+    position: relative;
+    width: 100%;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =====================================================
+   04. MARKET TICKER
+===================================================== */
+
+.market-ticker-section {
+    width: 100%;
+    overflow: hidden;
+    padding: 23px 0;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.ticker-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 55px;
+    white-space: nowrap;
+}
+
+.ticker-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ticker-item img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.ticker-item .ticker-name {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ticker-item .ticker-price {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ticker-item .ticker-change {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ticker-change.positive {
+    color: var(--color-success);
+}
+
+.ticker-change.negative {
+    color: var(--color-danger);
+}
+
+
+/* =====================================================
+   05. ABOUT SECTION
+===================================================== */
+
+.about-section {
+    padding: 125px 0;
+}
+
+.about-section .section-heading {
+    max-width: 720px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 55px;
+}
+
+.about-card {
+    min-height: 250px;
+    padding: 32px;
+    background: linear-gradient(
+        145deg,
+        var(--color-surface),
+        rgba(20, 24, 23, 0.55)
+    );
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: var(--transition);
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(183, 245, 106, 0.35);
+}
+
+.about-card .card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    background: rgba(183, 245, 106, 0.1);
+    color: var(--color-primary);
+}
+
+.about-card h3 {
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.about-card p {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   06. MARKETS SECTION
+===================================================== */
+
+.markets-section {
+    padding: 125px 0;
+    background: #0D100F;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.market-overview {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+.market-stat-card {
+    padding: 24px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.market-stat-card .stat-label {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.market-stat-card .stat-value {
+    display: block;
+    color: var(--color-text);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.market-stat-card .stat-change {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.market-table-wrapper {
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.market-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.market-table-header h3 {
+    font-size: 18px;
+}
+
+.market-table-header a {
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.market-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.market-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    min-width: 600px;
+    padding: 22px 25px;
+    border-bottom: 1px solid var(--color-border);
+    transition: var(--transition);
+}
+
+.market-row:last-child {
+    border-bottom: none;
+}
+
+.market-row:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.market-asset {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.market-asset img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.market-asset .asset-name {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.market-asset .asset-symbol {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.market-price {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.market-change {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.market-change.positive {
+    color: var(--color-success);
+}
+
+.market-change.negative {
+    color: var(--color-danger);
+}
+
+
+
+/* =====================================================
+   08. SUPPORT SECTION
+===================================================== */
+
+.support-section {
+    padding: 125px 0;
+    background: #0D100F;
+    border-top: 1px solid var(--color-border);
+}
+
+.support-section .section-heading {
+    text-align: center;
+    margin-inline: auto;
+}
+
+.support-content {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.support-form {
+    width: 100%;
+}
+
+.support-form .btn-primary {
+    width: 100%;
+    min-height: 50px;
+}
+
+
+/* =====================================================
+   09. FOOTER
+===================================================== */
+
+.footer {
+    padding: 65px 0 25px;
+    background: var(--color-background);
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 45px;
+    padding-bottom: 55px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.footer-brand p {
+    color: var(--color-text-muted);
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.footer-links,
+.footer-account-links {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 25px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.footer-bottom a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =====================================================
+   10. ANIMATION PREPARATION
+===================================================== */
+
+[data-animate] {
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.hero-content > * {
+    will-change: transform, opacity;
+}
+
+.hero-visual {
+    will-change: transform;
+}
+
+.about-card,
+.market-stat-card {
+    will-change: transform;
+}
+
+
+/* =====================================================
+   11. REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+
+/* =========================================
+   NOVEX — NAVBAR
+========================================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(9, 11, 11, 0.72);
+    border-bottom: 1px solid transparent;
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(9, 11, 11, 0.94);
+    border-bottom-color: var(--color-border);
+}
+
+.navbar-container {
+    min-height: 86px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+/* Brand */
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.brand-symbol {
+    width: 35px;
+    height: 35px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--color-primary);
+    color: var(--color-background);
+
+    border-radius: 10px;
+
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.brand-name {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* Navigation */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.nav-link {
+    position: relative;
+
+    color: var(--color-text-muted);
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-text);
+}
+
+.nav-link.active::after {
+    content: '';
+
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--color-primary);
+    border-radius: 5px;
+}
+
+/* Navbar Actions */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-shrink: 0;
+}
+
+.nav-login {
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-login:hover {
+    color: var(--color-primary);
+}
+
+.nav-signup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 19px;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.nav-signup span {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.nav-signup:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* Mobile Navigation Elements */
+
+.mobile-nav-actions,
+.menu-toggle {
+    display: none;
+}
+
+/* Mobile Menu Open State */
+
+body.menu-open {
+    overflow: hidden;
+}
+
+
+/* =========================================
+   NOVEX — RESPONSIVE NAVBAR
+========================================= */
+
+@media (max-width: 992px) {
+
+    .navbar-container {
+        gap: 20px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .navbar-actions {
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar-container {
+        min-height: 76px;
+    }
+
+    /* Mobile Menu */
+
+    .nav-menu {
+        position: fixed;
+        top: 76px;
+        left: 0;
+
+        width: 100%;
+        height: calc(100dvh - 76px);
+
+        padding: 35px 6%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+
+        background: var(--color-background);
+        border-top: 1px solid var(--color-border);
+
+        transform: translateX(100%);
+        visibility: hidden;
+
+        transition:
+            transform 0.35s ease,
+            visibility 0.35s ease;
+
+        overflow-y: auto;
+    }
+
+    .nav-menu.active {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .nav-link {
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .nav-link.active::after {
+        bottom: -6px;
+    }
+
+    /* Hide Desktop Actions */
+
+    .navbar-actions {
+        display: none;
+    }
+
+    /* Show Mobile Actions */
+
+    .mobile-nav-actions {
+        width: 100%;
+        margin-top: 15px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .mobile-login {
+        color: var(--color-text);
+        font-weight: 600;
+    }
+
+    .mobile-signup {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Hamburger */
+
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 9px;
+
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    .menu-toggle span {
+        width: 19px;
+        height: 2px;
+
+        background: var(--color-text);
+        border-radius: 5px;
+
+        transition: all 0.3s ease;
+    }
+
+    .menu-toggle.active span:first-child {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:last-child {
+        transform: translateY(-4px) rotate(-45deg);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar-container {
+        min-height: 70px;
+    }
+
+    .nav-menu {
+        top: 70px;
+        height: calc(100dvh - 70px);
+    }
+
+    .brand-symbol {
+        width: 32px;
+        height: 32px;
+        font-size: 20px;
+    }
+
+    .brand-name {
+        font-size: 21px;
+    }
+}
+
+
+/* =========================================
+   NOVEX — NAVBAR END
+========================================= */
+
+
+/* =====================================================
+   NOVEX — COMPLETE HERO SECTION
+===================================================== */
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero-section {
+    position: relative;
+    min-height: 760px;
+    padding: 175px 0 100px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 78% 45%,
+            rgba(183, 245, 106, 0.075),
+            transparent 38%
+        ),
+        var(--color-background);
+}
+
+.hero-container {
+    min-height: 480px;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+/* =========================================
+   HERO CONTENT — LEFT SIDE
+========================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 27px;
+
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.eyebrow-dot {
+    width: 7px;
+    height: 7px;
+
+    background: var(--color-primary);
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px rgba(183, 245, 106, 0.7);
+}
+
+.hero-content h1 {
+    max-width: 650px;
+
+    font-size: clamp(48px, 5.5vw, 76px);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -3.5px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.hero-description {
+    max-width: 490px;
+    margin-top: 25px;
+
+    color: var(--color-text-muted);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Hero Buttons */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    min-height: 52px;
+    padding: 0 23px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.hero-primary-btn {
+    background: var(--color-primary);
+    color: var(--color-background);
+}
+
+.hero-primary-btn:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-3px);
+}
+
+.hero-primary-btn span {
+    font-size: 18px;
+}
+
+.hero-secondary-btn {
+    background: rgba(255, 255, 255, 0.035);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+}
+
+.hero-secondary-btn:hover {
+    background: var(--color-surface);
+    border-color: rgba(183, 245, 106, 0.35);
+}
+
+.hero-secondary-btn span {
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+/* Trust Message */
+
+.hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 35px;
+}
+
+.trust-icon {
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.hero-trust p {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   HERO VISUAL — RIGHT SIDE
+===================================================== */
+
+.hero-visual {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 1 / 1;
+
+    margin: 0 auto;
+
+    display: grid;
+    place-items: center;
+}
+
+/* Background Glow */
+
+.visual-glow {
+    position: absolute;
+    z-index: -2;
+
+    width: 75%;
+    height: 75%;
+
+    background: rgba(183, 245, 106, 0.12);
+    filter: blur(100px);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+/* Digital Globe */
+
+.digital-globe {
+    position: absolute;
+    z-index: -1;
+
+    width: 70%;
+    aspect-ratio: 1;
+
+    overflow: hidden;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            rgba(183, 245, 106, 0.2),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at center,
+            rgba(17, 39, 22, 0.65),
+            rgba(5, 12, 8, 0.95) 70%
+        );
+
+    border: 1px solid rgba(183, 245, 106, 0.16);
+
+    box-shadow:
+        inset 0 0 65px rgba(183, 245, 106, 0.09),
+        0 0 70px rgba(183, 245, 106, 0.06);
+
+    pointer-events: none;
+}
+
+.globe-grid {
+    position: absolute;
+    inset: -20%;
+
+    background-image: radial-gradient(
+        rgba(183, 245, 106, 0.7) 1px,
+        transparent 1.5px
+    );
+
+    background-size: 9px 9px;
+    opacity: 0.22;
+    border-radius: 50%;
+
+    mask-image: radial-gradient(
+        ellipse,
+        black 15%,
+        transparent 70%
+    );
+}
+
+.globe-glow {
+    position: absolute;
+    inset: 15%;
+
+    border: 1px solid rgba(183, 245, 106, 0.12);
+    border-radius: 50%;
+
+    box-shadow: 0 0 30px rgba(183, 245, 106, 0.08);
+}
+
+/* =========================================
+   ORBITAL RINGS
+========================================= */
+
+.hero-orbit {
+    position: absolute;
+    z-index: 0;
+
+    border: 1px solid rgba(183, 245, 106, 0.2);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.orbit-one {
+    width: 94%;
+    height: 54%;
+
+    transform: rotate(-24deg);
+}
+
+.orbit-two {
+    width: 83%;
+    height: 75%;
+
+    transform: rotate(48deg);
+
+    border-color: rgba(183, 245, 106, 0.12);
+}
+
+.orbit-point {
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+
+    background: var(--color-primary);
+    border-radius: 50%;
+
+    box-shadow: 0 0 18px var(--color-primary);
+}
+
+.point-one {
+    top: 12%;
+    right: 17%;
+}
+
+.point-two {
+    bottom: 9%;
+    left: 15%;
+}
+
+
+/* =========================================
+   FLOATING CRYPTO CARDS
+========================================= */
+
+.crypto-coin {
+    position: absolute;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 13px;
+
+    background: rgba(15, 21, 17, 0.94);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 13px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    will-change: transform;
+}
+
+.coin-icon {
+    width: 39px;
+    height: 39px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(255, 255, 255, 0.055);
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+.coin-icon img {
+    width: 23px;
+    height: 23px;
+
+    object-fit: contain;
+}
+
+.coin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.coin-info strong {
+    color: var(--color-text);
+    font-size: 11px;
+}
+
+.coin-info span {
+    color: var(--color-text-muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Individual Coin Positions */
+
+.coin-bitcoin {
+    top: 10%;
+    left: 5%;
+}
+
+.coin-ethereum {
+    top: 16%;
+    right: 0;
+}
+
+.coin-solana {
+    bottom: 13%;
+    right: 3%;
+}
+
+
+/* =========================================
+   CENTRAL NOVEX MARKET CARD
+========================================= */
+
+.market-glass-card {
+    position: relative;
+    z-index: 2;
+
+    width: 75%;
+    max-width: 390px;
+
+    padding: 21px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(28, 39, 30, 0.96),
+        rgba(10, 17, 12, 0.97)
+    );
+
+    border: 1px solid rgba(183, 245, 106, 0.3);
+    border-radius: 19px;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.5),
+        0 0 45px rgba(183, 245, 106, 0.07),
+        inset 0 1px rgba(255, 255, 255, 0.09);
+
+    transform: rotate(-5deg);
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+}
+
+/* Card Header */
+
+.market-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.market-card-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.mini-brand-icon {
+    width: 25px;
+    height: 25px;
+
+    display: block;
+    place-items: center;
+    border-radius: 7px;
+    flex-shrink: 0;
+    object-fit: cover;
+
+    background: var(--color-primary);
+    color: var(--color-background);
+
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.market-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: var(--color-text-muted);
+    font-size: 8px;
+    letter-spacing: 0.7px;
+}
+
+.market-status > span {
+    width: 6px;
+    height: 6px;
+
+    background: var(--color-primary);
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px var(--color-primary);
+}
+
+/* Card Heading */
+
+.market-card-content {
+    margin-top: 25px;
+}
+
+.market-card-heading > span {
+    color: var(--color-text-muted);
+    font-size: 10px;
+}
+
+.market-card-heading h3 {
+    margin-top: 8px;
+
+    color: var(--color-text);
+    font-size: 23px;
+    letter-spacing: -0.7px;
+}
+
+.market-card-heading p {
+    margin-top: 6px;
+
+    color: var(--color-text-muted);
+    font-size: 10px;
+}
+
+/* Decorative Chart */
+
+.market-chart {
+    height: 85px;
+    margin-top: 13px;
+}
+
+.market-chart svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+/* Asset List */
+
+.market-assets {
+    margin-top: 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.market-asset {
+    min-height: 48px;
+    padding: 8px 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255, 255, 255, 0.025);
+
+    border: 1px solid rgba(255, 255, 255, 0.055);
+    border-radius: 9px;
+}
+
+.market-asset-identity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.market-asset-identity img {
+    width: 23px;
+    height: 23px;
+
+    object-fit: contain;
+}
+
+.market-asset-identity div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.market-asset-identity strong {
+    color: var(--color-text);
+    font-size: 10px;
+}
+
+.market-asset-identity span {
+    color: var(--color-text-muted);
+    font-size: 8px;
+}
+
+.asset-explore {
+    color: var(--color-primary);
+    font-size: 9px;
+    font-weight: 600;
+}
+
+/* Card Footer */
+
+.market-card-footer {
+    margin-top: 17px;
+    padding-top: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid var(--color-border);
+
+    color: var(--color-text-muted);
+    font-size: 7px;
+    letter-spacing: 1px;
+}
+
+.footer-pulse {
+    width: 7px;
+    height: 7px;
+
+    background: var(--color-primary);
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px var(--color-primary);
+}
+
+/* Light Beneath Visual */
+
+.visual-base-light {
+    position: absolute;
+    z-index: -1;
+
+    bottom: 6%;
+    left: 20%;
+
+    width: 60%;
+    height: 15px;
+
+    background: var(--color-primary);
+    filter: blur(35px);
+    opacity: 0.35;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   HERO BOTTOM DECORATION
+========================================= */
+
+.hero-bottom-line {
+    position: absolute;
+    bottom: 0;
+    left: 5%;
+
+    width: 90%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--color-border),
+        transparent
+    );
+}
+
+
+/* =====================================================
+   RESPONSIVE HERO SECTION
+===================================================== */
+
+/* =========================================
+   1200px
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .hero-container {
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(48px, 5.2vw, 68px);
+    }
+
+    .hero-visual {
+        max-width: 480px;
+    }
+
+    .market-glass-card {
+        width: 78%;
+    }
+}
+
+
+/* =========================================
+   992px
+========================================= */
+
+@media (max-width: 992px) {
+
+    .hero-section {
+        padding-top: 150px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+        letter-spacing: -2.5px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        max-width: 400px;
+    }
+
+    .market-glass-card {
+        width: 80%;
+        padding: 17px;
+    }
+
+    .crypto-coin {
+        padding: 8px 10px;
+    }
+
+    .coin-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .coin-icon img {
+        width: 19px;
+        height: 19px;
+    }
+
+    .coin-bitcoin {
+        left: 0;
+    }
+
+    .coin-ethereum {
+        right: -2%;
+    }
+}
+
+
+/* =========================================
+   768px — TABLET / MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: auto;
+        padding: 135px 0 85px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .hero-content {
+        max-width: 600px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .hero-eyebrow {
+        justify-content: center;
+        font-size: 9px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(45px, 9vw, 65px);
+        letter-spacing: -2.5px;
+    }
+
+    .hero-description {
+        margin: 20px auto 0;
+        max-width: 480px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        max-width: 440px;
+        width: 100%;
+    }
+
+    .market-glass-card {
+        width: 75%;
+        max-width: 350px;
+    }
+
+    .crypto-coin {
+        gap: 7px;
+    }
+
+    .coin-bitcoin {
+        left: 2%;
+        top: 8%;
+    }
+
+    .coin-ethereum {
+        right: 1%;
+        top: 13%;
+    }
+
+    .coin-solana {
+        right: 1%;
+        bottom: 10%;
+    }
+
+    .hero-bottom-line {
+        left: 6%;
+        width: 88%;
+    }
+}
+
+
+/* =========================================
+   480px — SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        padding-top: 120px;
+        padding-bottom: 75px;
+    }
+
+    .hero-container {
+        gap: 45px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+        line-height: 1.12;
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero-trust p {
+        font-size: 10px;
+    }
+
+    .hero-visual {
+        max-width: 350px;
+    }
+
+    .market-glass-card {
+        width: 76%;
+        padding: 13px;
+        border-radius: 14px;
+    }
+
+    .market-card-content {
+        margin-top: 18px;
+    }
+
+    .market-card-heading h3 {
+        font-size: 18px;
+    }
+
+    .market-chart {
+        height: 65px;
+    }
+
+    .market-asset {
+        min-height: 40px;
+        padding: 6px 8px;
+    }
+
+    .crypto-coin {
+        padding: 7px;
+        border-radius: 10px;
+    }
+
+    .coin-icon {
+        width: 27px;
+        height: 27px;
+    }
+
+    .coin-icon img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .coin-info strong {
+        font-size: 9px;
+    }
+
+    .coin-info span {
+        font-size: 8px;
+    }
+
+    .coin-bitcoin {
+        left: 0;
+        top: 7%;
+    }
+
+    .coin-ethereum {
+        right: 0;
+        top: 12%;
+    }
+
+    .coin-solana {
+        right: 0;
+        bottom: 9%;
+    }
+
+    .hero-orbit {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .crypto-coin,
+    .hero-orbit,
+    .market-glass-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =====================================================
+   END OF NOVEX HERO SECTION
+===================================================== */
+
+/* =================================
+   NOVEX — MARKET TICKER
+================================= */
+
+.market-ticker-section {
+    position: relative;
+    width: 100%;
+    padding: 28px 5%;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.ticker-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 22px;
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ticker-indicator {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 10px rgba(183, 245, 106, 0.6);
+}
+
+.ticker-viewport {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.ticker-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.ticker-track {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    min-width: max-content;
+}
+
+.ticker-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 185px;
+}
+
+.ticker-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.ticker-asset {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 65px;
+}
+
+.ticker-asset strong {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ticker-asset span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.ticker-price {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.ticker-change {
+    padding: 5px 8px;
+    border-radius: 6px;
+    background: rgba(183, 245, 106, 0.08);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.ticker-change.negative {
+    background: rgba(240, 100, 100, 0.08);
+    color: var(--color-danger);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .market-ticker-section {
+        padding: 24px 5%;
+    }
+
+    .ticker-track {
+        justify-content: flex-start;
+        gap: 28px;
+    }
+
+    .ticker-item {
+        min-width: 175px;
+    }
+}
+
+
+
+
+
+/* =================================
+   NOVEX — ABOUT SECTION
+================================= */
+
+.about-section {
+    position: relative;
+    padding: 120px 5%;
+    overflow: hidden;
+}
+
+.about-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* Main layout */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(50px, 7vw, 100px);
+}
+
+/* =================================
+   LEFT — ABOUT CONTENT
+================================= */
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 580px;
+    min-width: 0;
+}
+
+.about-content .section-eyebrow {
+    margin-bottom: 22px;
+}
+
+.about-title {
+    width: 100%;
+    max-width: 580px;
+    margin: 0;
+    font-size: clamp(42px, 4.5vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    font-weight: 700;
+}
+
+.about-title span {
+    display: inline;
+    color: var(--color-primary);
+}
+
+.about-description {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 22px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.about-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: fit-content;
+    min-height: 52px;
+    margin-top: 30px;
+    padding: 14px 24px;
+}
+
+/* =================================
+   RIGHT — ABOUT VISUAL
+================================= */
+
+.about-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+}
+
+.about-card-main {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    min-height: 360px;
+    padding: 32px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 80% 15%,
+            rgba(183, 245, 106, 0.12),
+            transparent 40%
+        ),
+        var(--color-surface);
+}
+
+.about-card-top,
+.about-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about-card-label {
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-card-icon {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.about-card-symbol {
+    margin-top: 35px;
+    color: var(--color-primary);
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: -5px;
+    width: 76px;
+    height: 76px;
+    display: block;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-card-main h3 {
+    margin-top: 12px;
+    font-size: 29px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-card-main h3 span {
+    color: var(--color-primary);
+}
+
+.about-card-main p {
+    max-width: 290px;
+    margin-top: 12px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-card-line {
+    width: 100%;
+    height: 1px;
+    margin: 28px 0 20px;
+    background: var(--color-border);
+}
+
+.about-card-footer {
+    gap: 12px;
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Floating information card */
+
+.about-floating-note {
+    position: absolute;
+    right: -10px;
+    bottom: 25px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-surface-light);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.floating-note-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    background: rgba(183, 245, 106, 0.1);
+    color: var(--color-primary);
+}
+
+.about-floating-note div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.about-floating-note strong {
+    color: var(--color-text);
+    font-size: 12px;
+}
+
+.about-floating-note div span {
+    color: var(--color-text-muted);
+    font-size: 10px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 992px) {
+    .about-section {
+        padding: 100px 5%;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .about-content {
+        max-width: 720px;
+    }
+
+    .about-title {
+        max-width: 680px;
+    }
+
+    .about-description {
+        max-width: 600px;
+    }
+
+    .about-visual {
+        min-height: 430px;
+    }
+
+    .about-floating-note {
+        right: max(0px, calc((100% - 440px) / 2 - 15px));
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 576px) {
+    .about-section {
+        padding: 80px 5%;
+    }
+
+    .about-layout {
+        gap: 40px;
+    }
+
+    .about-content .section-eyebrow {
+        margin-bottom: 18px;
+    }
+
+    .about-title {
+        font-size: clamp(38px, 10vw, 48px);
+        line-height: 1.1;
+        letter-spacing: -1.8px;
+    }
+
+    .about-description {
+        margin-top: 18px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .about-cta {
+        margin-top: 25px;
+    }
+
+    .about-visual {
+        min-height: 370px;
+    }
+
+    .about-card-main {
+        min-height: 340px;
+        padding: 25px;
+    }
+
+    .about-card-symbol {
+        margin-top: 28px;
+    }
+
+    .about-card-main h3 {
+        font-size: 25px;
+    }
+
+    .about-floating-note {
+        right: 0;
+        bottom: 0;
+        padding: 12px;
+    }
+
+    .about-card-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}
+
+
+
+
+/* =========================================
+   NOVEX — PREMIUM MARKETS SECTION
+========================================= */
+
+.markets-section {
+    position: relative;
+    padding: 120px 5%;
+    overflow: hidden;
+    background: var(--color-background);
+}
+
+.markets-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.markets-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 65px;
+}
+
+.markets-heading-content {
+    max-width: 680px;
+}
+
+.markets-heading-content .section-title {
+    margin-top: 20px;
+    font-size: clamp(38px, 4.5vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+}
+
+.markets-heading-content .section-title span {
+    color: var(--color-primary);
+}
+
+.markets-description {
+    max-width: 500px;
+    margin-top: 20px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.markets-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+    min-height: 50px;
+    padding: 13px 22px;
+}
+
+/* =========================================
+   MARKET OVERVIEW HEADER
+========================================= */
+
+.markets-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.markets-overview-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.markets-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 12px rgba(183, 245, 106, 0.55);
+}
+
+.markets-overview-note {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+/* =========================================
+   ASSET GRID
+========================================= */
+
+.markets-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* =========================================
+   ASSET CARD
+========================================= */
+
+.asset-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 265px;
+    padding: 25px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    background: var(--color-surface);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.asset-card::before {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(183, 245, 106, 0.07),
+        transparent 70%
+    );
+    content: "";
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.asset-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(183, 245, 106, 0.28);
+    background: var(--color-surface-light);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+.asset-card:hover::before {
+    opacity: 1;
+}
+
+/* =========================================
+   ASSET IDENTITY
+========================================= */
+
+.asset-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.asset-identity {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.asset-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--color-border);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.asset-icon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.bitcoin-icon {
+    background: rgba(247, 147, 26, 0.08);
+}
+
+.ethereum-icon {
+    background: rgba(98, 126, 234, 0.09);
+}
+
+.solana-icon {
+    background: rgba(153, 69, 255, 0.09);
+}
+
+.bnb-icon {
+    background: rgba(240, 185, 11, 0.08);
+}
+
+.xrp-icon {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.asset-name {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.asset-name h3 {
+    overflow: hidden;
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.asset-name span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.asset-card-arrow {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 31px;
+    height: 31px;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.asset-card:hover .asset-card-arrow {
+    color: var(--color-primary);
+    border-color: rgba(183, 245, 106, 0.35);
+    background: rgba(183, 245, 106, 0.08);
+}
+
+/* =========================================
+   ASSET PRICE
+========================================= */
+
+.asset-card-price {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 32px;
+}
+
+.asset-price-label {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.asset-card-price strong {
+    overflow-wrap: anywhere;
+    color: var(--color-text);
+    font-size: clamp(22px, 2vw, 27px);
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+/* =========================================
+   CARD DIVIDER
+========================================= */
+
+.asset-card-divider {
+    width: 100%;
+    height: 1px;
+    margin: 23px 0 18px;
+    background: var(--color-border);
+}
+
+/* =========================================
+   MARKET DETAILS
+========================================= */
+
+.asset-card-bottom {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.asset-change-group,
+.asset-cap-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+}
+
+.asset-detail-label {
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.market-row-change {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: rgba(183, 245, 106, 0.09);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.market-row-change.negative {
+    background: rgba(240, 100, 100, 0.09);
+    color: var(--color-danger);
+}
+
+.asset-cap-group strong {
+    max-width: 100%;
+    overflow: hidden;
+    color: var(--color-text);
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* =========================================
+   CARD ACTION
+========================================= */
+
+.asset-card-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 20px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.asset-card-action span {
+    color: var(--color-primary);
+    font-size: 14px;
+}
+
+.asset-card-action:hover {
+    color: var(--color-primary);
+}
+
+/* =========================================
+   MARKETS FOOTER
+========================================= */
+
+.markets-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .markets-section {
+        padding: 100px 5%;
+    }
+
+    .markets-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .markets-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+    .markets-section {
+        padding: 85px 5%;
+    }
+
+    .markets-heading {
+        margin-bottom: 45px;
+    }
+
+    .markets-heading-content .section-title {
+        font-size: 38px;
+        letter-spacing: -1.7px;
+    }
+
+    .markets-description {
+        font-size: 14px;
+    }
+
+    .markets-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .markets-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .asset-card {
+        min-height: 250px;
+        padding: 22px;
+    }
+
+    .asset-card-price {
+        margin-top: 25px;
+    }
+
+    .asset-card-price strong {
+        font-size: 25px;
+    }
+
+    .markets-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        font-size: 10px;
+    }
+}
+
+
+
+
+/* =========================================
+   NOVEX — MISSION SECTION
+========================================= */
+
+.mission-section {
+    position: relative;
+    padding: 110px 5% 100px;
+    overflow: hidden;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mission-section .container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* MAIN LAYOUT */
+
+.mission-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: clamp(50px, 7vw, 90px);
+}
+
+/* LEFT CONTENT */
+
+.mission-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 560px;
+    min-width: 0;
+}
+
+.mission-content .section-eyebrow {
+    margin-bottom: 24px;
+}
+
+.mission-title {
+    max-width: 540px;
+    font-size: clamp(42px, 4.3vw, 60px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    font-weight: 700;
+}
+
+.mission-title span {
+    color: var(--color-primary);
+}
+
+.mission-description {
+    max-width: 455px;
+    margin-top: 24px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.mission-description + .mission-description {
+    margin-top: 16px;
+}
+
+.mission-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 700;
+    transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.mission-cta:hover {
+    gap: 21px;
+    color: var(--color-primary-hover);
+}
+
+/* RIGHT VISUAL CARD */
+
+.mission-visual {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+    padding: 38px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(183, 245, 106, 0.11),
+            transparent 38%
+        ),
+        linear-gradient(
+            145deg,
+            #171e19 0%,
+            #0c100e 75%
+        );
+}
+
+.mission-glow {
+    position: absolute;
+    z-index: -1;
+    top: 15%;
+    right: -15%;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(183, 245, 106, 0.1);
+    filter: blur(90px);
+    pointer-events: none;
+}
+
+.mission-visual-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 440px;
+}
+
+.mission-visual-label {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mission-statement {
+    position: relative;
+    margin-top: 52px;
+}
+
+.mission-quote-mark {
+    display: block;
+    color: var(--color-primary);
+    font-family: Georgia, serif;
+    font-size: 68px;
+    line-height: 0.7;
+}
+
+.mission-statement h3 {
+    max-width: 410px;
+    margin-top: 20px;
+    color: var(--color-text);
+    font-size: clamp(30px, 3vw, 40px);
+    line-height: 1.17;
+    letter-spacing: -1.7px;
+    font-weight: 700;
+}
+
+.mission-visual-line {
+    display: block;
+    width: 55px;
+    height: 2px;
+    margin-top: 32px;
+    background: var(--color-primary);
+}
+
+.mission-visual-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.mission-visual-footer span:last-child {
+    max-width: 190px;
+    text-align: right;
+    line-height: 1.5;
+}
+
+/* DECORATIVE ORBITS */
+
+.mission-orbit {
+    position: absolute;
+    z-index: 0;
+    border: 1px solid rgba(183, 245, 106, 0.07);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.mission-orbit-one {
+    width: 360px;
+    height: 360px;
+    top: -210px;
+    right: -130px;
+}
+
+.mission-orbit-two {
+    width: 290px;
+    height: 290px;
+    bottom: -200px;
+    left: -120px;
+}
+
+/* PRINCIPLES */
+
+.mission-principles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    margin-top: 75px;
+    padding-top: 30px;
+    border-top: 1px solid var(--color-border);
+}
+
+.principle-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    min-width: 0;
+}
+
+.principle-number {
+    flex-shrink: 0;
+    padding-top: 2px;
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.principle-item h3 {
+    margin-bottom: 9px;
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.principle-item p {
+    max-width: 240px;
+    color: var(--color-text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .mission-section {
+        padding: 90px 5%;
+    }
+
+    .mission-layout {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 35px;
+    }
+
+    .mission-title {
+        font-size: clamp(38px, 5vw, 50px);
+    }
+
+    .mission-visual {
+        min-height: 390px;
+        padding: 28px;
+    }
+
+    .mission-statement h3 {
+        font-size: 32px;
+    }
+
+    .mission-principles {
+        gap: 22px;
+        margin-top: 65px;
+    }
+
+    .principle-item {
+        gap: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .mission-section {
+        padding: 75px 5%;
+    }
+
+    .mission-layout {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .mission-content {
+        max-width: 100%;
+    }
+
+    .mission-title {
+        max-width: 520px;
+        font-size: clamp(39px, 9vw, 50px);
+        letter-spacing: -2px;
+    }
+
+    .mission-description {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .mission-visual {
+        min-height: 370px;
+        padding: 28px;
+        border-radius: 18px;
+    }
+
+    .mission-statement {
+        margin-top: 48px;
+    }
+
+    .mission-statement h3 {
+        font-size: 34px;
+    }
+
+    .mission-principles {
+        grid-template-columns: 1fr;
+        gap: 27px;
+        margin-top: 55px;
+        padding-top: 28px;
+    }
+
+    .principle-item p {
+        max-width: 350px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .mission-title {
+        font-size: 36px;
+    }
+
+    .mission-visual {
+        min-height: 340px;
+        padding: 23px;
+    }
+
+    .mission-statement h3 {
+        font-size: 29px;
+    }
+
+    .mission-visual-footer {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================================
+   NOVEX — SUPPORT SECTION
+========================================= */
+
+.support-section {
+    position: relative;
+    padding: 120px 5% 40px;
+    background: var(--color-background);
+    overflow: hidden;
+}
+
+.support-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 90px;
+}
+
+
+/* Support Content */
+
+.support-content {
+    max-width: 480px;
+}
+
+.support-title {
+    margin-top: 22px;
+    margin-bottom: 22px;
+    font-size: clamp(38px, 4.5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+}
+
+.support-title span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.support-description {
+    max-width: 440px;
+    margin-bottom: 32px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.support-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 21px;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: var(--color-background);
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.support-cta:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-3px);
+}
+
+.support-cta span {
+    font-size: 18px;
+}
+
+
+/* Support Cards */
+
+.support-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.support-card {
+    position: relative;
+    min-height: 225px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.support-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(183, 245, 106, 0.3);
+    background: var(--color-surface-light);
+}
+
+.support-card-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.support-card-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: rgba(183, 245, 106, 0.09);
+    color: var(--color-primary);
+    font-size: 20px;
+}
+
+.support-card-number {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.support-card h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.support-card p {
+    margin-bottom: 22px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.support-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.support-card a:hover {
+    gap: 15px;
+}
+
+
+/* Featured Support Card */
+
+.support-card-featured {
+    grid-column: 1 / -1;
+    min-height: 190px;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(183, 245, 106, 0.09),
+            transparent 45%
+        ),
+        var(--color-surface);
+}
+
+.support-card-featured .support-card-top {
+    margin-bottom: 20px;
+}
+
+
+/* Bottom Label */
+
+.support-bottom-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 85px;
+    padding-top: 22px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* Responsive Support */
+
+@media (max-width: 992px) {
+
+    .support-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .support-content {
+        max-width: 650px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .support-section {
+        padding: 90px 5% 35px;
+    }
+
+    .support-title {
+        font-size: clamp(36px, 8vw, 48px);
+    }
+
+    .support-cards {
+        gap: 12px;
+    }
+
+    .support-card {
+        padding: 20px;
+        min-height: 220px;
+    }
+
+    .support-bottom-line {
+        margin-top: 55px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .support-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .support-card,
+    .support-card-featured {
+        grid-column: auto;
+        min-height: 195px;
+    }
+
+    .support-bottom-line {
+        gap: 15px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+
+
+/* =========================================
+   NOVEX — PREMIUM FOOTER
+========================================= */
+
+.footer {
+    position: relative;
+    padding: 0 5% 30px;
+    overflow: hidden;
+    background: #070909;
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* =========================================
+   FOOTER CTA
+========================================= */
+
+.footer-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+    padding: 90px 0 75px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.footer-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer-cta h2 {
+    max-width: 650px;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -4px;
+    font-weight: 700;
+}
+
+.footer-cta h2 span {
+    display: block;
+    color: var(--color-primary);
+}
+
+.footer-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    flex-shrink: 0;
+    padding: 17px 22px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: #090B0B;
+    font-size: 13px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.footer-cta-button:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-4px);
+}
+
+.footer-cta-button span {
+    font-size: 18px;
+}
+
+
+/* =========================================
+   FOOTER MAIN
+========================================= */
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 1fr 1fr;
+    gap: 55px;
+    padding: 75px 0 85px;
+}
+
+
+/* Brand */
+
+.footer-brand {
+    max-width: 310px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--color-text);
+    font-size: 37px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.footer-logo span {
+    color: var(--color-primary);
+}
+
+.footer-brand p {
+    max-width: 270px;
+    margin-bottom: 28px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.footer-brand-meta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #737C75;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.footer-brand-dot {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 12px rgba(183, 245, 106, 0.4);
+}
+
+
+/* Navigation Columns */
+
+.footer-column-label {
+    display: block;
+    margin-bottom: 27px;
+    color: #737C75;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.footer-column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-column a {
+    color: #B0B6B0;
+    font-size: 13px;
+    transition: var(--transition);
+}
+
+.footer-column a:hover {
+    color: var(--color-primary);
+    padding-left: 5px;
+}
+
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.footer-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 45px;
+    padding: 25px 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.footer-disclaimer-label {
+    flex-shrink: 0;
+    color: #737C75;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.footer-disclaimer p {
+    max-width: 780px;
+    color: #737C75;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   OVERSIZED BRAND WATERMARK
+========================================= */
+
+.footer-watermark {
+    padding: 35px 0 15px;
+    color: rgba(255, 255, 255, 0.045);
+    font-size: clamp(100px, 19vw, 250px);
+    font-weight: 800;
+    letter-spacing: -0.09em;
+    line-height: 0.85;
+    text-align: center;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.footer-watermark span {
+    color: rgba(183, 245, 106, 0.12);
+}
+
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid var(--color-border);
+}
+
+.footer-bottom > span {
+    color: #737C75;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.footer-legal-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-legal-links a {
+    color: #737C75;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.footer-legal-links a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =========================================
+   RESPONSIVE FOOTER
+========================================= */
+
+@media (max-width: 992px) {
+
+    .footer-cta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px 35px;
+    }
+
+    .footer-watermark {
+        font-size: 20vw;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .footer-cta {
+        padding: 70px 0 55px;
+    }
+
+    .footer-cta h2 {
+        font-size: clamp(42px, 9vw, 60px);
+        letter-spacing: -2.5px;
+    }
+
+    .footer-main {
+        padding: 60px 0;
+        gap: 45px 25px;
+    }
+
+    .footer-disclaimer {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-watermark {
+        padding: 30px 0 20px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .footer {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .footer-cta {
+        gap: 30px;
+    }
+
+    .footer-cta h2 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo {
+        font-size: 33px;
+    }
+
+    .footer-watermark {
+        font-size: 19vw;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .footer-legal-links {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+}
